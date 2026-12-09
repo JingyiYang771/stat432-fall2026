@@ -18,9 +18,14 @@
 !/homework/week-[0-9][0-9]/homework-[0-9][0-9].pdf
 !/homework/week-[0-9][0-9]/homework-[0-9][0-9].html
 
+# Homework assignments involving a skill also require its definition.
+!/homework/week-[0-9][0-9]/SKILL.md
+
+
 # Keep only final-project files.
 /project/*
 !/project/final-report.pdf
 !/project/final-report.html
-!/project/appendix.pdf
-!/project/appendix.html
+!/project/supplementary.pdf
+!/project/supplementary.html
+!/project/SKILL.md
