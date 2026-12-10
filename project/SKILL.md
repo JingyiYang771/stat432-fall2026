@@ -24,16 +24,16 @@ description: Prepare data, fit and evaluate support vector machine classifiers, 
   a baseline and an RBF kernel when a nonlinear boundary is plausible. Tune the
   regularization cost (C) for each kernel and the RBF scale (gamma or equivalent).
 - Compare candidates on the same cross-validation folds. Use mean misclassification
-  rate by default. When class imbalance or error costs matter, choose a suitable
+  rate or mean RMSE. When class imbalance or error costs matter, choose a suitable
   primary metric before tuning and still report the mean misclassification rates.
   Record the folds, seed where applicable, and candidate settings.
 - Select the best setting on the primary metric and favor a simpler fit when
   performance is comparable. Refit the full pipeline on all training data and evaluate
-  once on the reserved test set when available. Without a test set, use nested
+  once on the reserved test set when available using RMSE or MAE. Without a test set, use nested
   cross-validation when feasible, repeating the full selection procedure within
   each outer training fold. Otherwise, report the tuning scores as model-selection
   evidence and state the limitation.
-- The 10 in total models checked in cross-validation.
+- There should be 10 in total models checked in cross-validation.
 
 ## Interpretation and file output
 
@@ -47,7 +47,7 @@ description: Prepare data, fit and evaluate support vector machine classifiers, 
   insertion point or append a new section while preserving existing content.
 - Include all code needed to reproduce the results, from data loading through evaluation,
   and the code that generates the tuning figure and results table. Show candidate settings
-  and mean CV misclassification rates, and label scores by their evaluation split.
+  and mean CV misclassification rates or mean CV RMSE results, and label scores by their evaluation split.
 - Match the file format. Use executable cells or chunks where supported, code blocks in
   prose documents, or comments for explanations in scripts. Verify that the added code
   runs and the written results match its output.
